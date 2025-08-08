@@ -1,0 +1,16 @@
+.sticky-box {
+  position: sticky;
+  top: 0;
+  background-color: #ff7043;
+  color: white;
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 18px;
+  border-bottom: 2px solid #00796b;
+  z-index: 100;
+}
+.content {
+  margin: 40px 0;
+  font-size: 18px;
+  line-height: 1.8;
+}
